@@ -2195,6 +2195,10 @@ submodule = "extensions/zed"
 path = "extensions/glsl"
 version = "0.2.5"
 
+[gml]
+submodule = "extensions/gml"
+version = "0.3.1"
+
 [gn]
 submodule = "extensions/gn"
 version = "1.4.0"
